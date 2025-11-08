@@ -1,0 +1,16 @@
+com\jobportal\config\SecurityConfig.class
+com\jobportal\repository\UserRepository.class
+com\jobportal\config\DataInitializer.class
+com\jobportal\controller\AuthController.class
+com\jobportal\repository\ContactRepository.class
+com\jobportal\JobPortalApplication.class
+com\jobportal\service\UserService.class
+com\jobportal\controller\UserController.class
+com\jobportal\model\User.class
+com\jobportal\config\WebMvcConfig.class
+com\jobportal\model\Contact.class
+com\jobportal\controller\JobController.class
+com\jobportal\config\PasswordConfig.class
+com\jobportal\controller\PageController.class
+com\jobportal\service\ContactService.class
+com\jobportal\controller\ContactController.class
